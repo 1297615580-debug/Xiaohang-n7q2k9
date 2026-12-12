@@ -1,0 +1,419 @@
+mixed-port: 7890
+allow-lan: true
+mode: "rule"
+log-level: "info"
+external-controller: "127.0.0.1:9090"
+proxies:
+  - name: "US01"
+    type: "hysteria2"
+    server: "vpn-us-001.fastervpn.world"
+    sni: "vpn-us-001.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "JP21"
+    type: "hysteria2"
+    server: "vpn-jp-021.fastervpn.world"
+    sni: "vpn-jp-021.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:qQe1z5kU8kN6SlKnDt9Ru3Qp"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "HK04"
+    type: "hysteria2"
+    server: "vpn-hk-004.fastervpn.world"
+    sni: "vpn-hk-004.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "HK05"
+    type: "hysteria2"
+    server: "vpn-hk-005.fastervpn.world"
+    sni: "vpn-hk-005.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "HK06"
+    type: "hysteria2"
+    server: "vpn-hk-006.fastervpn.world"
+    sni: "vpn-hk-006.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "hk07"
+    type: "hysteria2"
+    server: "vpn-hk-007.fastervpn.worlD"
+    sni: "vpn-hk-007.fastervpn.worlD"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "SG01"
+    type: "hysteria2"
+    server: "vpn-sg-001.fastervpn.world"
+    sni: "vpn-sg-001.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ9wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "SG02"
+    type: "hysteria2"
+    server: "vpn-sg-002.fastervpn.world"
+    sni: "vpn-sg-002.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ9wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "SG03"
+    type: "hysteria2"
+    server: "vpn-sg-003.fastervpn.world"
+    sni: "vpn-sg-003.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ9wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "JP01"
+    type: "hysteria2"
+    server: "vpn-jp-001.fastervpn.world"
+    sni: "vpn-jp-001.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:qQe1z5kU8kN6SlKnDt9Ru3Qp"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "JP02"
+    type: "hysteria2"
+    server: "vpn-jp-002.fastervpn.world"
+    sni: "vpn-jp-002.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ9wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "JP03"
+    type: "hysteria2"
+    server: "vpn-jp-003.fastervpn.world"
+    sni: "vpn-jp-003.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ9wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "JP04"
+    type: "hysteria2"
+    server: "vpn-jp-004.fastervpn.world"
+    sni: "vpn-jp-004.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ9wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "US02"
+    type: "hysteria2"
+    server: "vpn-us-002.fastervpn.world"
+    sni: "vpn-us-002.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "US03"
+    type: "hysteria2"
+    server: "vpn-us-003.fastervpn.world"
+    sni: "vpn-us-003.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "US04"
+    type: "hysteria2"
+    server: "vpn-us-004.fastervpn.world"
+    sni: "vpn-us-004.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "US05"
+    type: "hysteria2"
+    server: "vpn-us-005.fastervpn.world"
+    sni: "vpn-us-005.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "US06"
+    type: "hysteria2"
+    server: "vpn-us-006.fastervpn.world"
+    sni: "vpn-us-006.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "GB01"
+    type: "hysteria2"
+    server: "vpn-uk-001.fastervpn.world"
+    sni: "vpn-uk-001.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "GB02"
+    type: "hysteria2"
+    server: "vpn-uk-002.fastervpn.world"
+    sni: "vpn-uk-002.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "DE01"
+    type: "hysteria2"
+    server: "vpn-de-001.fastervpn.world"
+    sni: "vpn-de-001.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "DE02"
+    type: "hysteria2"
+    server: "vpn-de-002.fastervpn.world"
+    sni: "vpn-de-002.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "AU01"
+    type: "hysteria2"
+    server: "vpn-au-001.fastervpn.world"
+    sni: "vpn-au-001.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "AU02"
+    type: "hysteria2"
+    server: "vpn-au-002.fastervpn.world"
+    sni: "vpn-au-002.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "CA01"
+    type: "hysteria2"
+    server: "vpn-ca-001.fastervpn.world"
+    sni: "vpn-ca-001.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "CA02"
+    type: "hysteria2"
+    server: "vpn-ca-002.fastervpn.world"
+    sni: "vpn-ca-002.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "IN01"
+    type: "hysteria2"
+    server: "vpn-in-001.fastervpn.world"
+    sni: "vpn-in-001.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "IN02"
+    type: "hysteria2"
+    server: "vpn-in-002.fastervpn.world"
+    sni: "vpn-in-002.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "FR02"
+    type: "hysteria2"
+    server: "vpn-fr-002.fastervpn.world"
+    sni: "vpn-fr-002.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "TW01"
+    type: "hysteria2"
+    server: "vpn-tw-001.fastervpn.world"
+    sni: "vpn-tw-001.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:qQe1z15kU8kN6SlKnDt9Ru3Qp"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "TW02"
+    type: "hysteria2"
+    server: "vpn-tw-002.fastervpn.world"
+    sni: "vpn-tw-002.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:qQe1z15kU8kN6SlKnDt9Ru3Qp"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "TW03"
+    type: "hysteria2"
+    server: "vpn-tw-003.fastervpn.world"
+    sni: "vpn-tw-003.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:qQe1z15kU8kN6SlKnDt9Ru3Qp"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "VN01"
+    type: "hysteria2"
+    server: "vpn-vn-001.fastervpn.world"
+    sni: "vpn-vn-001.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:qQe1z15kU8kN6SlKnDt9Ru3Qp"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "KR01"
+    type: "hysteria2"
+    server: "vpn-kr-001.fastervpn.world"
+    sni: "vpn-kr-001.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ9wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "KR02"
+    type: "hysteria2"
+    server: "vpn-kr-002.fastervpn.world"
+    sni: "vpn-kr-002.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ9wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+  - name: "KR03"
+    type: "hysteria2"
+    server: "vpn-kr-003.fastervpn.world"
+    sni: "vpn-kr-003.fastervpn.world"
+    port: 443
+    password: "144d9e3d4f585a0999eb08e38b294f06:H7mP2xY9kJ4nQ9wR5tF6vB3z"
+    up: 15
+    down: 40
+    skip-cert-verify: true
+proxy-groups:
+  - name: "Proxy"
+    type: "select"
+    proxies:
+      - "AUTO"
+      - "US01"
+      - "JP21"
+      - "HK04"
+      - "HK05"
+      - "HK06"
+      - "hk07"
+      - "SG01"
+      - "SG02"
+      - "SG03"
+      - "JP01"
+      - "JP02"
+      - "JP03"
+      - "JP04"
+      - "US02"
+      - "US03"
+      - "US04"
+      - "US05"
+      - "US06"
+      - "GB01"
+      - "GB02"
+      - "DE01"
+      - "DE02"
+      - "AU01"
+      - "AU02"
+      - "CA01"
+      - "CA02"
+      - "IN01"
+      - "IN02"
+      - "FR02"
+      - "TW01"
+      - "TW02"
+      - "TW03"
+      - "VN01"
+      - "KR01"
+      - "KR02"
+      - "KR03"
+  - name: "AUTO"
+    type: "url-test"
+    proxies:
+      - "US01"
+      - "JP21"
+      - "HK04"
+      - "HK05"
+      - "HK06"
+      - "hk07"
+      - "SG01"
+      - "SG02"
+      - "SG03"
+      - "JP01"
+      - "JP02"
+      - "JP03"
+      - "JP04"
+      - "US02"
+      - "US03"
+      - "US04"
+      - "US05"
+      - "US06"
+      - "GB01"
+      - "GB02"
+      - "DE01"
+      - "DE02"
+      - "AU01"
+      - "AU02"
+      - "CA01"
+      - "CA02"
+      - "IN01"
+      - "IN02"
+      - "FR02"
+      - "TW01"
+      - "TW02"
+      - "TW03"
+      - "VN01"
+      - "KR01"
+      - "KR02"
+      - "KR03"
+    url: "http://www.gstatic.com/generate_204"
+    interval: 86400
+rules:
+  - "DOMAIN-SUFFIX,test.fastervpn.world,DIRECT"
+  - "DOMAIN-SUFFIX,fastervpn.world,DIRECT"
+  - "DOMAIN-SUFFIX,fastervpn99.icu,DIRECT"
+  - "DOMAIN-SUFFIX,google.com,Proxy"
+  - "DOMAIN-SUFFIX,github.com,Proxy"
+  - "MATCH,Proxy"
